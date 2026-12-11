@@ -47,7 +47,7 @@ The opt-in test searches for Van Gogh drawings, resolves the first artwork and i
 
 ## Runner labels:
 
-Apple jobs use `[self-hosted, macOS, ARM64]` with an active Xcode installation and the required iOS/tvOS/watchOS/visionOS SDKs installed. Tests run on macOS; other platforms receive Release compile checks. Generic Pages deployment uses `ubuntu-latest`. Do not change global Xcode selection or clear shared caches.
+Apple jobs use `[self-hosted, macOS, ARM64]` with an active Xcode installation and the required iOS/tvOS/watchOS/visionOS SDKs installed. Tests run on macOS; other platforms receive Release compile checks. Pages deployment uses the same self-hosted macOS runner labels. Do not change global Xcode selection or clear shared caches.
 
 PR/main workflows run the same validation steps: consumer integration, strict nonmutating lint, locked resolution, deterministic tests, Release build, all-platform compilation, and DocC. Draft PRs run validation. Fork code is skipped on the persistent self-hosted runner; maintainers must review it and arrange isolated validation before accepting external contributions.
 
